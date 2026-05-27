@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Arte - Contacto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Formulario de Contacto</h1>
+
+        <div id="mensajeFeedback" class="mensaje"></div>
+
+        <form id="formContacto" novalidate>
+            <div>
+                <label for="nombre">Nombre Completo (Obligatorio):</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+
+            <div>
+                <label for="correo">Correo Electrónico (Obligatorio):</label>
+                <input type="email" id="correo" name="correo" required>
+            </div>
+
+            <div>
+                <label for="mensaje">Texto / Mensaje (Escribe aquí "compra" o "venta"):</label>
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+            </div>
+
+            <div>
+                <label for="tipo">Tipo de Solicitud:</label>
+                <select id="tipo" name="tipo">
+                    <option value="">-- Seleccione una opción --</option>
+                    <option value="Compra">Compra</option>
+                    <option value="Venta">Venta</option>
+                    <option value="General">Consulta General</option>
+                </select>
+            </div>
+
+            <button type="submit">Enviar Formulario</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Instituto Profesional San Sebastián</p>
+    </footer>
+
+    <script src="contacto.js"></script>
+</body>
+</html>

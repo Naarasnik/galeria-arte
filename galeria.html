@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Arte - Exposición</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Galería de Obras</h1>
+        
+        <div class="grid-galeria" id="gridGaleria">
+            
+            <div class="tarjeta-obra" id="Obra-1">
+                <img src="imagenes/Obra-1.jpeg" alt="Obra-1" class="img-obra" data-titulo="Familia en corazón" data-autor="Aslan van Gogh" data-descripcion="Una hermosa representación ed su familia dentro de un corazón  .">
+                <h3>Familia en corazón</h3>
+                                <button class="btn-eliminar">Eliminar Imagen</button>
+
+ 
+            </div>
+
+            <div class="tarjeta-obra" id="Obra-2">
+                <img src="imagenes/Obra-2.jpeg" alt="Obra-2" class="img-obra" data-titulo="Arcoíris" data-autor="Aslan van Gogh" data-descripcion="Un arcoiris de colores.">
+                <h3>Arcoiris
+                </h3>
+                <button class="btn-eliminar">Eliminar Imagen</button>
+            </div>
+                                
+            <div class="tarjeta-obra" id="Obra-3">
+                <img src="imagenes/Obra-3.jpeg" alt="Obra-3" class="img-obra" data-titulo="Familia" data-autor="Aslan van Gogh" data-descripcion="Familia en el campo.">
+                <h3>Familia
+                </h3>
+                <button class="btn-eliminar">Eliminar Imagen</button>
+            </div>
+
+              <div class="tarjeta-obra" id="Obra-4">
+                <img src="imagenes/Obra-4.jpeg" alt="Obra-4" class="img-obra" data-titulo="Aslan y mamá" data-autor="Aslan van Gogh" data-descripcion="Familia en el campo.">
+                <h3>Aslan y mamá
+                </h3>
+                <button class="btn-eliminar">Eliminar Imagen</button>
+            </div>
+
+              <div class="tarjeta-obra" id="Obra-2">
+                <img src="imagenes/Obra-5.jpeg" alt="Obra-5" class="img-obra" data-titulo="porque te amo mucho" data-autor="Aslan van Gogh" data-descripcion="Familia en el campo.">
+                <h3>Porque te amo mucho
+                </h3>
+                <button class="btn-eliminar">Eliminar Imagen</button>
+            </div>
+
+              <div class="tarjeta-obra" id="Obra-2">
+                <img src="imagenes/Obra-6.jpeg" alt="Obra-6" class="img-obra" data-titulo="Familia" data-autor="Nikola Picasso" data-descripcion="Casa.">
+                <h3>Casa
+                </h3>
+                <button class="btn-eliminar">Eliminar Imagen</button>
+            </div>
+
+              <div class="tarjeta-obra" id="Obra-2">
+                <img src="imagenes/Obra-7.jpeg" alt="Obra-7" class="img-obra" data-titulo="Globo" data-autor="Nikola Picasso" data-descripcion="Familia en el campo.">
+                <h3>Globo
+                </h3>
+                <button class="btn-eliminar">Eliminar Imagen</button>
+            </div>
+
+
+
+
+
+        </div>
+
+        <div id="modalDetalles" class="modal" style="display: none;">
+            <div class="contenido-modal">
+                <span id="btnCerrarModal" class="cerrar">&times;</span>
+                <h2 id="modalTitulo">Título de la Obra</h2>
+                <p><strong>Autor:</strong> <span id="modalAutor">Autor de la Obra</span></p>
+                <p><strong>Descripción:</strong> <span id="modalDescripcion">Descripción detallada...</span></p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Instituto Profesional San Sebastián</p>
+    </footer>
+
+    <script src="galeria.js"></script>
+</body>
+</html>

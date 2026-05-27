@@ -1,0 +1,227 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.6;
+
+    /* --- CÓDIGO PARA LA IMAGEN DE FONDO --- */
+    /* Si usas una imagen local: */
+    background-image: url('imagenes/fondo.jpg'); 
+    
+    /* Si prefieres usar un enlace de internet, descomenta esta línea y borra la de arriba: */
+    /* background-image: url('https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?q=80&w=1200'); */
+
+    background-repeat: no-repeat;  /* Evita que la imagen se duplique como mosaico */
+    background-size: cover;        /* Hace que la imagen cubra toda la pantalla de forma proporcional */
+    background-position: center;   /* Centra la imagen horizontal y verticalmente */
+    background-attachment: fixed;  /* Efecto elegante: la imagen se queda fija mientras bajas con el scroll */
+}
+
+header {
+    background-color: #1a252f;
+    padding: 1rem;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #4c759e;
+}
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    min-height: 70vh;
+}
+
+h1 {
+    text-align: center;
+    color: #4c759e;
+    margin-bottom: 30px;
+}
+
+/* --- ESTILOS DE LA PÁGINA DE INICIO --- */
+#introduccion {
+    background: #e7dab3;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* --- ESTILOS DE LA GRÍLLA DE LA GALERÍA --- */
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.tarjeta-obra {
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    padding-bottom: 20px;
+    transition: transform 0.3s;
+}
+
+.tarjeta-obra:hover {
+    transform: translateY(-5px);
+}
+
+.img-obra {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    cursor: pointer; /* Cambia el cursor a mano para indicar que es clickeable (Modal) */
+}
+
+.btn-eliminar {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-eliminar:hover {
+    background-color: #c0392b;
+}
+
+/* --- ESTILOS DE LA VENTANA MODAL (REQUISITO GALERÍA) --- */
+.modal {
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo oscuro semitransparente */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenido-modal {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    animation: aparecerModal 0.3s ease-out;
+}
+
+@keyframes aparecerModal {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.cerrar {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #aaa;
+    cursor: pointer;
+}
+
+.cerrar:hover {
+    color: #333;
+}
+
+/* --- ESTILOS DEL FORMULARIO DE CONTACTO --- */
+form {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+form div {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+textarea {
+    resize: vertical;
+}
+
+form button[type="submit"] {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+form button[type="submit"]:hover {
+    background-color: #27ae60;
+}
+
+/* Contenedor de mensajes de feedback de validación */
+.mensaje {
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+    border-radius: 4px;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #1a252f;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
